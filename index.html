@@ -3507,6 +3507,9 @@ using (bucket_id = 'products');</pre>
                             state.settings.storeName = m.value.storeName || state.settings.storeName;
                             state.settings.currency = m.value.currency || state.settings.currency;
                             state.settings.whatsapp = m.value.whatsapp ?? state.settings.whatsapp;
+                            if (m.value.adminPassword) {
+                                state.settings.adminPassword = m.value.adminPassword;
+                            }
                             if (Array.isArray(m.value.paymentMethods) && m.value.paymentMethods.length > 0) {
                                 state.settings.paymentMethods = m.value.paymentMethods;
                             }
@@ -3630,6 +3633,7 @@ using (bucket_id = 'products');</pre>
                             storeName: state.settings.storeName,
                             currency: state.settings.currency,
                             whatsapp: state.settings.whatsapp || '',
+                            adminPassword: state.settings.adminPassword || '1234',
                             paymentMethods: state.settings.paymentMethods || [...DEFAULT_PAYMENT_METHODS],
                             deliveryPoints: state.settings.deliveryPoints || [...DEFAULT_DELIVERY_POINTS]
                         }
