@@ -159,7 +159,7 @@
 </head>
 <body class="bg-nonah-50/70 text-slate-800 font-sans min-h-screen flex flex-col pb-24 sm:pb-28 selection:bg-nonah-200 selection:text-nonah-950">
 <!-- NONAH_ANNOUNCEMENT_START -->
-<div id="gh-announcement-bar"  data-enabled="1" data-mode="ticker" data-position="top" data-offset-x="0" data-offset-y="0" data-size-step="2" data-width="100%" data-shape="rose" data-height-px="" data-radius-px="" data-speed-sec="22" data-items="[{&quot;text&quot;:&quot;🎉 كل عام وأنتم بخير 2027!  احتفالاً بالعام الجديد، استمتعوا بخصومات تصل إلى 10% على منتجات المتجر 🎁 تسوقوا الآن وتتبعوا طلبكم لحظة بلحظة ✨&quot;,&quot;enabled&quot;:true,&quot;mode&quot;:&quot;ticker&quot;}]" dir="rtl" data-pin="fixed" data-extra="{&quot;btnText&quot;:&quot;&quot;,&quot;btnUrl&quot;:&quot;&quot;,&quot;noClose&quot;:false}" data-fmt="{&quot;font&quot;:&quot;&quot;,&quot;color&quot;:&quot;&quot;,&quot;bg&quot;:&quot;&quot;,&quot;weight&quot;:&quot;&quot;,&quot;align&quot;:&quot;&quot;,&quot;border&quot;:&quot;&quot;,&quot;corner&quot;:&quot;&quot;,&quot;shadow&quot;:&quot;&quot;,&quot;effect&quot;:&quot;&quot;}" style="position:fixed;top:0px;bottom:auto;left:0;right:0;margin:0 auto;width:100%;max-width:100vw;height:auto;max-height:none;overflow:visible;z-index:9999;">
+<div id="gh-announcement-bar"  data-enabled="1" data-mode="ticker" data-position="top" data-offset-x="0" data-offset-y="0" data-size-step="2" data-width="100%" data-shape="rose" data-height-px="" data-radius-px="" data-speed-sec="22" data-items="[{&quot;text&quot;:&quot;🎉 كل عام وأنتم بخير 2027!  احتفالاً بالعام الجديد، استمتعوا بخصومات تصل إلى 10% على منتجات المتجر 🎁 تسوقوا الآن وتتبعوا طلبكم لحظة بلحظة ✨&quot;,&quot;enabled&quot;:true,&quot;mode&quot;:&quot;ticker&quot;}]" dir="rtl" data-pin="fixed" data-extra="{&quot;btnText&quot;:&quot;&quot;,&quot;btnUrl&quot;:&quot;&quot;,&quot;noClose&quot;:true}" data-fmt="{&quot;font&quot;:&quot;&quot;,&quot;color&quot;:&quot;&quot;,&quot;bg&quot;:&quot;&quot;,&quot;weight&quot;:&quot;&quot;,&quot;align&quot;:&quot;&quot;,&quot;border&quot;:&quot;&quot;,&quot;corner&quot;:&quot;&quot;,&quot;shadow&quot;:&quot;&quot;,&quot;effect&quot;:&quot;&quot;}" style="position:fixed;top:0px;bottom:auto;left:0;right:0;margin:0 auto;width:100%;max-width:100vw;height:auto;max-height:none;overflow:visible;z-index:9999;">
   <style>
     
     @keyframes ghPulse { 50% { transform:scale(.97); } }
@@ -189,11 +189,19 @@
         </div>
       </div>
       
-      <button  type="button" onclick="this.closest('.gh-ann-row').style.display='none'" aria-label="إخفاء" style="background:transparent;border:0;color:currentColor;font-size:18px;line-height:1;cursor:pointer;padding:0 4px;flex:0 0 auto;">&times;</button>
+      <button hidden type="button" onclick="this.closest('.gh-ann-row').style.display='none'" aria-label="إخفاء" style="background:transparent;border:0;color:currentColor;font-size:18px;line-height:1;cursor:pointer;padding:0 4px;flex:0 0 auto;">&times;</button>
     </div>
   </div>
 </div>
 <!-- NONAH_ANNOUNCEMENT_END -->
+
+
+
+
+
+
+
+
 
 
 
