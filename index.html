@@ -163,20 +163,21 @@
   <style>
     html, body { margin:0; padding:0; }
     @keyframes ghTickerRtl { 0% { transform: translateX(-50%); } 100% { transform: translateX(0%); } }
-    #gh-announcement-bar .gh-track { display:flex; width:max-content; gap:40px; white-space:nowrap; animation:ghTickerRtl 8s linear infinite; }
-    #gh-announcement-bar .gh-track:hover { animation-play-state:paused; }
-    #gh-announcement-bar .is-banner .gh-track { animation:none; width:100%; max-width:100%; justify-content:center; white-space:normal; flex-wrap:wrap; text-align:center; overflow-wrap:anywhere; word-break:break-word; gap:8px; }
-    #gh-announcement-bar .is-banner span { max-width:100%; white-space:normal; overflow-wrap:anywhere; word-break:break-word; }
+    #gh-announcement-bar .is-ticker .gh-track { display:flex; width:max-content; gap:40px; white-space:nowrap; animation:ghTickerRtl 8s linear infinite; }
+    #gh-announcement-bar .is-ticker .gh-track:hover { animation-play-state:paused; }
+    #gh-announcement-bar .is-banner .gh-ann-text-wrap { overflow:visible !important; }
+    #gh-announcement-bar .is-banner .gh-track { display:block !important; animation:none !important; width:100% !important; max-width:100% !important; white-space:normal !important; text-align:center; }
+    #gh-announcement-bar .is-banner .gh-ann-msg { display:inline !important; white-space:normal !important; overflow-wrap:break-word !important; word-break:normal !important; line-height:1.45; }
   </style>
-<div class="gh-ann-row"  style="background:linear-gradient(90deg,#9f123d,#e11d58,#be1246);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0px;border:1px solid rgba(255,255,255,0.2);box-shadow:none;color:#ffffff;padding:9px 12px;min-height:42px;display:flex;align-items:center;font-family:Cairo,system-ui,sans-serif;font-size:clamp(11px,14px,2.8vw);font-weight:700;overflow:visible;height:auto;">
-    <div class="" style="width:100%;max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px;">
-      <div style="flex:1 1 auto;min-width:0;width:100%;overflow:hidden;">
+<div class="gh-ann-row is-ticker"  style="background:linear-gradient(90deg,#9f123d,#e11d58,#be1246);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0px;border:1px solid rgba(255,255,255,0.2);box-shadow:none;color:#ffffff;padding:9px 10px;min-height:42px;display:flex;align-items:center;font-family:Cairo,system-ui,sans-serif;font-size:clamp(10.5px,14px,3.2vw);font-weight:700;overflow:visible;height:auto;width:100%;">
+    <div style="width:100%;max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;">
+      <div class="gh-ann-text-wrap" style="flex:1 1 auto;min-width:0;width:100%;overflow:hidden;">
         <div class="gh-track">
-          <span>​🌟 عام سعيد مليء بالخير! احتفالاً بقدوم 2027 استمتع بخصومات رأس السنة حتى 20%.</span>
-          <span aria-hidden="true">​🌟 عام سعيد مليء بالخير! احتفالاً بقدوم 2027 استمتع بخصومات رأس السنة حتى 20%.</span>
+          <span class="gh-ann-msg">​🌟 عام سعيد مليء بالخير! احتفالاً بقدوم 2027 استمتع بخصومات رأس السنة حتى 20%.</span>
+          <span class="gh-ann-msg" aria-hidden="true">​🌟 عام سعيد مليء بالخير! احتفالاً بقدوم 2027 استمتع بخصومات رأس السنة حتى 20%.</span>
         </div>
       </div>
-      <button type="button" onclick="this.closest('.gh-ann-row').style.display='none'" aria-label="إخفاء" style="background:transparent;border:0;color:currentColor;font-size:18px;line-height:1;cursor:pointer;padding:0 4px;flex-shrink:0;">&times;</button>
+      <button type="button" onclick="this.closest('.gh-ann-row').style.display='none'" aria-label="إخفاء" style="background:transparent;border:0;color:currentColor;font-size:18px;line-height:1;cursor:pointer;padding:0 4px;flex:0 0 auto;">&times;</button>
     </div>
   </div>
 </div>
